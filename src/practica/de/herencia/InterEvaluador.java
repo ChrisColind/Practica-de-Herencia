@@ -9,6 +9,6 @@ package practica.de.herencia;
  *
  * @author Rogelio
  */
-public interface InterEvaluador {
+public interface InterEvaluador{
     void evaluar(String nombreEmpleado, int puntuacion);
 }

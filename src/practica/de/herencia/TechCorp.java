@@ -10,25 +10,26 @@ import java.util.ArrayList;
  *
  * @author Rogelio
  */
-public class TechCorp {
-    public static void main(String[] args) {
+public class TechCorp{
+    public static void main(String[] args){
 
         Desarrollador dev = new Desarrollador(
-            "Ana López", 28, 1234567, 555111, "Calle 10",
+            "Ana Lopez", 28, 1234567, 555111, "Calle 10",
             45000, 1, "2022-03-15", "Tiempo completo", "Software",
             "Java", "Mid", "Git, Docker", 5
         );
 
         Gerente gerente = new Gerente(
             "Carlos Ruiz", 45, 7654321, 555222, "Av. Central",
-            90000, 2, "2018-01-10", "Tiempo completo", "Dirección",
-            "Tecnología", 12, 150000, "Semanal"
+            90000, 2, "2018-01-10", "Tiempo completo", "Direccion",
+            "Tecnologia", 12, 150000, "Semanal"
         );
 
         DesarrolladorS senior = new DesarrolladorS(
-            "María Torres", 35, 9876543, 555333, "Calle 5",
+            "Christopher Rogelio", 35, 9876543, 555333, "Calle 5",
             75000, 3, "2019-06-01", "Tiempo completo", "Software",
-            "Python", "Experto", "Kubernetes, AWS", 20
+            "Java", "Experto", "Kubernetes, AWS", 20,
+            10, 8, 3, true
         );
 
         ArrayList<Empleado> lista = new ArrayList<>();
@@ -47,11 +48,11 @@ public class TechCorp {
         }
 
         System.out.println("===Interfaces===");
-        for (Empleado e : lista) {
+        for (Empleado e : lista){
             if (e instanceof InterEvaluador) {
                 ((InterEvaluador) e).evaluar("Juan Perez", 9);
             }
-            if (e instanceof InterCapacitador) {
+            if (e instanceof InterCapacitador){
                 ((InterCapacitador) e).capacitar("Clean Code", 3);
             }
         }

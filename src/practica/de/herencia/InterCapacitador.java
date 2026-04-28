@@ -9,6 +9,6 @@ package practica.de.herencia;
  *
  * @author Rogelio
  */
-interface InterCapacitador {
+interface InterCapacitador{
     void capacitar(String tema, int duracionHoras);
 }

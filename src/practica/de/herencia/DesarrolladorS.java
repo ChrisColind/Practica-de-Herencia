@@ -15,9 +15,11 @@ public class DesarrolladorS extends Desarrollador implements InterCapacitador, I
     public int proyectosLiderados;
     public int nivel;
     public boolean  mentoria;
-    public DesarrolladorS(String nombre, int edad, int DNI, int numero, String direccion, double salario, int ID, String fechaContratacion, String contrato, 
-            String area, String lenguaje, String dominio, String herramientas, int cantidadProyectos, int Exp, int proyectosLiderador, int nivel, boolean  mentoria){
+    public DesarrolladorS(String nombre, int edad, int DNI, int numero, String direccion, double salario, int ID, String fechaContratacion, String contrato, String area, 
+            String lenguaje, String dominio, String herramientas, int cantidadProyectos, int Exp, int proyectosLiderados, int nivel, boolean mentoria){
+        
         super(nombre, edad, DNI, numero, direccion, salario, ID, fechaContratacion, contrato, area, lenguaje, dominio, herramientas, cantidadProyectos);
+        
         this.Exp = Exp;
         this.proyectosLiderados = proyectosLiderados;
         this.nivel = nivel;
